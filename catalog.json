@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "dictionaries": [
   {
    "id": "jmdict-dut",
@@ -9,11 +9,11 @@
    "name": "Nederlands",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-dut.zip",
-   "sha256": "62f74c1c39da0a046ba542bcfa82b389b94ef107a5a0c69771d6684263976d68",
-   "size": 3343289,
+   "sha256": "4de1320102cf7829b6aeb0299b571d3897d743b55e16133a1b6fe2b604a35883",
+   "size": 3343473,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -23,11 +23,11 @@
    "name": "Français",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-fre.zip",
-   "sha256": "558866b20a5bdeb6ffcb2228630ad8b33be6250677313a6c14d312910a3d28ff",
-   "size": 650833,
+   "sha256": "218a2b8f13ccb463ec475e9e1aad8804065110ecaf97a104b2d0611612f43b12",
+   "size": 650837,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -37,11 +37,11 @@
    "name": "Deutsch",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-ger.zip",
-   "sha256": "5a7300eca5f440a48f02cb6d374c1c80435dcce5d5dc9c651dc9199e9a23e299",
-   "size": 7035692,
+   "sha256": "52c9bf068cc11725b0ac8f0b50a4be74e8b4c6188af6c86112ed1a7e60fc3150",
+   "size": 7036699,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -51,11 +51,11 @@
    "name": "Magyar",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-hun.zip",
-   "sha256": "3c70446a8526643b34c7709f4e2eeaf364390e8053ae49531462d9e6bee161f8",
-   "size": 2123845,
+   "sha256": "ad3a88f55c3d92e71d8716bb17c14f2ae070d1f72d657cc29e3fdeca1a739fb6",
+   "size": 2123893,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -65,11 +65,11 @@
    "name": "Русский",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-rus.zip",
-   "sha256": "5a625918c4b9ffbd4825c982cb4cdeb0bf39031255e4f14ecdd5913470271929",
-   "size": 3921889,
+   "sha256": "2c2f17d5d6a5c12e06c9bce2d9750fad706fba5a8ad88799dfcd0a9d2865821e",
+   "size": 3922753,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -79,11 +79,11 @@
    "name": "Slovenščina",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-slv.zip",
-   "sha256": "4f1ef4ecef74c2d37e87598614d7c81d7c15c3fa6621c417b75088a09b739115",
-   "size": 380481,
+   "sha256": "287500312ab517400513095dd0ab264acb2900b3f758d44229f67b85500b3694",
+   "size": 380469,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -93,11 +93,11 @@
    "name": "Español",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-spa.zip",
-   "sha256": "b28bb7f978e9ad5733c332bcbca0c28b7495d16ed6df30bd015d4964e2958c62",
-   "size": 1495365,
+   "sha256": "deb01e77e7f1789e224e333155164af83254f3ffe4f87822899e9f5532145805",
+   "size": 1495522,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -107,11 +107,11 @@
    "name": "Svenska",
    "project": "jmdict-simplified",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-swe.zip",
-   "sha256": "426217925325a4b9f362cdb29c91184cc480e3042b88aa44395096a52b833f71",
-   "size": 453402,
+   "sha256": "07a7cef5dbc8f3fefcc2f49c33decd7cdbff308305d09d13030adf391c2fe12b",
+   "size": 453410,
    "license": "CC BY-SA 4.0 (JMdict, EDRDG)",
    "ai": false,
-   "version": "3.6.2+20261208010459",
+   "version": "3.6.2+20261215195728",
    "page": "https://github.com/scriptin/jmdict-simplified"
   },
   {
@@ -121,11 +121,11 @@
    "name": "한국어",
    "project": "JMdict-ko",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/jmdict-ko.zip",
-   "sha256": "12b23be15888451f75dc5b138e96ca7b69fa5e76e8e70c9470e53c072c2d3339",
-   "size": 18561538,
+   "sha256": "df5ed2b27c6010d3e7b7120748c21325491a071d12ac88966a8f62efbe0f0a31",
+   "size": 18553354,
    "license": "CC BY-SA 4.0",
    "ai": true,
-   "version": "v2026.12.11.1101",
+   "version": "v2026.12.15.2249",
    "page": "https://github.com/kongchu2/jmdict-ko"
   },
   {
@@ -149,13 +149,13 @@
    "name": "日本語",
    "project": "WTY (Wiktionary → Yomitan)",
    "url": "https://github.com/zustuser/yomerune-dicts/releases/download/dicts/wty-jpn.zip",
-   "sha256": "6e452729014129340bb59a3caa870b995442ef7c150ff8911367094053a70f97",
-   "size": 3300598,
+   "sha256": "8a6a16608fe25e5d2ee08cec82dacb39c34b2ad2e5a7aee0fb59c100aaf5313b",
+   "size": 3300911,
    "license": "CC BY-SA 4.0 (Wiktionary)",
    "ai": false,
    "version": "wty-2026.12.13",
    "page": "https://github.com/yomidevs/wiktionary-to-yomitan",
-   "inputs": "wty 2026.12.13 + jmdict 3.6.2+20261208010459 + rules 2"
+   "inputs": "wty 2026.12.13 + jmdict 3.6.2+20261215195728 + rules 2"
   },
   {
    "id": "wty-kor",
@@ -170,7 +170,7 @@
    "ai": false,
    "version": "wty-2026.12.13",
    "page": "https://github.com/yomidevs/wiktionary-to-yomitan",
-   "inputs": "wty 2026.12.13 + jmdict 3.6.2+20261208010459 + rules 2"
+   "inputs": "wty 2026.12.13 + jmdict 3.6.2+20261215195728 + rules 2"
   }
  ]
 }
